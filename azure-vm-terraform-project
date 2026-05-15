@@ -1,0 +1,9 @@
+azure-vm-terraform-project/
+│
+├── README.md
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── provider.tf
+├── screenshots/
+└── diagrams/
